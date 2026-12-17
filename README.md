@@ -18,7 +18,7 @@
 1. リポジトリの「Add file」→「Upload files」を開く。
 2. 新しい index.html をドラッグして、既存の index.html を上書きする。
 3. 「Commit changes」を押す。
-4. 1〜3分後に https://masafujita716.github.io/2026NSSU_SKISKI_D3Guaid/ へ反映される。
+4. 1〜3分後に https://masafujita716.github.io/2026-NSSU_SKI_D3_guide/ へ反映される。
 
 ## 取扱い上の注意
 
